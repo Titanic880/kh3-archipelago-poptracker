@@ -2098,7 +2098,7 @@ function autoFill(slot_data)
         setToggle(code, chest_active[placement_id] == true)
     end
 
-    -- Goal (0 = 3 Proofs, 1 = 7 Heart Pieces)
+    -- Goal (1 - 7 Heart Pieces)
     local goal = slot_data["goal"] or 0
     setStage("goal", goal)
 

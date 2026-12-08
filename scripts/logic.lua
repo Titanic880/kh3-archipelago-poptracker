@@ -1,15 +1,13 @@
 -- Logic functions, used in access rules as $function_name
 
 -- ============================================================
--- Goal display (Proofs vs Heart Pieces)
+-- Goal display (Heart Pieces)
 -- ============================================================
 
 function update_goal_layout()
     local goal_obj = Tracker:FindObjectForCode("goal")
     if goal_obj and goal_obj.CurrentStage == 1 then
         Tracker:AddLayouts("layouts/goal_heart_pieces.json")
-    else
-        Tracker:AddLayouts("layouts/goal_proofs.json")
     end
 end
 
@@ -679,11 +677,8 @@ end
 function can_reach_final_boss()
     local goal_obj = Tracker:FindObjectForCode("goal")
     if goal_obj and goal_obj.CurrentStage == 1 then
+        --TODO: Replace 7 with dynamic value from APWORLD
         if Tracker:ProviderCountForCode("heart_piece") >= 7 then return 1 end
-        return 0
-    end
-    if countCodes({"proof_of_fantasy", "proof_of_promises", "proof_of_times_past"}) >= 3 then
-        return 1
     end
     return 0
 end
