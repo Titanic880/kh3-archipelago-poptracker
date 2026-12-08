@@ -51,7 +51,7 @@ ITEM_MAPPING_BY_NAME = {
     ["Ultima Weapon Shard"] = { code = "ultima_weapon_shard", type = "consumable" },
     -- The other Ultima Weapon modes send the keyblade: fill the shard counter.
     ["Ultima Weapon"] = { code = "ultima_weapon_shard", type = "consumable_max", max = 13 },
-
+    -- World unlock keyblades
     ["Hero's Origin"] = { code = "kb_heros_origin", type = "toggle" },
     ["Favorite Deputy"] = { code = "kb_favorite_deputy", type = "toggle" },
     ["Happy Gear"] = { code = "kb_happy_gear", type = "toggle" },
@@ -64,7 +64,11 @@ ITEM_MAPPING_BY_NAME = {
     ["Classic Tone"] = { code = "kb_classic_tone", type = "toggle" },
     ["Oblivion"] = { code = "kb_oblivion", type = "toggle" },
     ["Oathkeeper"] = { code = "kb_oathkeeper", type = "toggle" },
-
+    -- Other keyblades
+    ["Grand Chef"] = { code = "kb_grand_chef", type = "toggle" },
+    ["Hunny Spout"] = { code = "kb_hunny_spout", type = "toggle" },
+    ["Starlight"] = { code = "kb_starlight", type = "toggle" },
+    -- Wall Run(s)
     ["Unlock: Wall Run"] = { code = "wall_run", type = "toggle" },
     ["Wall Run: Arendelle"] = { code = "wall_run_fz", type = "toggle" },
     ["Wall Run: Keyblade Graveyard"] = { code = "wall_run_kg", type = "toggle" },
@@ -162,8 +166,4 @@ ITEM_MAPPING_BY_NAME = {
     ["Unlock Style: Hunny Spout"] = { code = "style_hunny_spout", type = "toggle" },
     ["Unlock Style: Starlight"] = { code = "style_starlight", type = "toggle" },
     ["Unlock Style: Pandora's Power"] = { code = "style_pandoras_power", type = "toggle" },
-    -- Other keyblades
-    ["Grand Chef"] = { code = "kb_grand_chef", type = "toggle" },
-    ["Hunny Spout"] = { code = "kb_hunny_spout", type = "toggle" },
-    ["Starlight"] = { code = "kb_starlight", type = "toggle" },
 }
