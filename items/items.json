@@ -256,6 +256,66 @@
     "img": "images/items/Blitz Form.png"
   },
   {
+    "name": "Wall Run: Arendelle",
+    "type": "toggle",
+    "codes": "wall_run_fz",
+    "img": "images/items/worlds/Arendelle.png"
+  },
+  {
+    "name": "Wall Run: Keyblade Graveyard",
+    "type": "toggle",
+    "codes": "wall_run_kg",
+    "img": "images/items/Keyblade Graveyard.png"
+  },
+  {
+    "name": "Wall Run: Kingdom of Corona",
+    "type": "toggle",
+    "codes": "wall_run_ra",
+    "img": "images/items/worlds/Kingdom of Corona.png"
+  },
+  {
+    "name": "Wall Run: Monstropolis",
+    "type": "toggle",
+    "codes": "wall_run_mi",
+    "img": "images/items/worlds/Monstropolis.png"
+  },
+  {
+    "name": "Wall Run: Olympus",
+    "type": "toggle",
+    "codes": "wall_run_he",
+    "img": "images/items/worlds/Olympus.png"
+  },
+  {
+    "name": "Wall Run: Re mind",
+    "type": "toggle",
+    "codes": "wall_run_remind",
+    "img": "images/items/ReMind.png"
+  },
+  {
+    "name": "Wall Run: San Fransokyo",
+    "type": "toggle",
+    "codes": "wall_run_bx",
+    "img": "images/items/worlds/San Fransokyo.png"
+  },
+  {
+    "name": "Wall Run: The Caribbean",
+    "type": "toggle",
+    "codes": "wall_run_ca",
+    "img": "images/items/worlds/The Caribbean.png"
+  },
+  {
+    "name": "Wall Run: Toy Box",
+    "type": "toggle",
+    "codes": "wall_run_ts",
+    "img": "images/items/worlds/Toy Box.png"
+  },
+  {
+    "name": "Wall Run: Twilight Town",
+    "type": "toggle",
+    "codes": "wall_run_tt",
+    "img": "images/items/worlds/Twilight Town.png"
+  },
+  {
     "name": "Unlock: Magic",
     "type": "toggle",
     "codes": "unlock_magic",
