@@ -2100,6 +2100,7 @@ function autoFill(slot_data)
 
     -- Goal (1 - 7 Heart Pieces)
     local goal = slot_data["goal"] or 0
+    --print("<<<<".. slot_data["goal"])
     setStage("goal", goal)
 
     -- Lucky Emblem milestone limit
