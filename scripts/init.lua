@@ -16,8 +16,6 @@ ScriptHost:LoadScript("scripts/keyblade_level_items.lua")
 -- Locations
 ScriptHost:LoadScript("scripts/locations.lua")
 
-
---#region ORIGINAL
 -- Maps
 --Determine Map types to load
 local dark_variant = (Tracker.ActiveVariantUID == "dark_vertical"
@@ -65,7 +63,6 @@ else
 end
 Tracker:AddLayouts("layouts/broadcast.json")
 Tracker:AddLayouts("layouts/settings.json")
---#endregion ORIGINAL
 -- Layout parts that follow the settings
 update_goal_layout()
 ScriptHost:AddWatchForCode("goal_layout_watch", "goal", update_goal_layout)
