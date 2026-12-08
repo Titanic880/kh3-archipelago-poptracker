@@ -13,28 +13,41 @@ ScriptHost:LoadScript("scripts/logic.lua")
 -- Keyblade level cells (before the layouts that place them)
 ScriptHost:LoadScript("scripts/keyblade_level_items.lua")
 
+-- Locations
+ScriptHost:LoadScript("scripts/locations.lua")
+
+
+--#region ORIGINAL
 -- Maps
-local dark_variant = (Tracker.ActiveVariantUID == "dark_vertical" or Tracker.ActiveVariantUID == "dark_horizontal"
-    or Tracker.ActiveVariantUID == "dark_vertical_compact" or Tracker.ActiveVariantUID == "dark_horizontal_compact"
-    or Tracker.ActiveVariantUID == "0_dark_horizontal_optimized")
+--Determine Map types to load
+local dark_variant = (Tracker.ActiveVariantUID == "dark_vertical"
+                   or Tracker.ActiveVariantUID == "dark_horizontal"
+                   or Tracker.ActiveVariantUID == "dark_vertical_compact"
+                   or Tracker.ActiveVariantUID == "dark_horizontal_compact"
+                   or Tracker.ActiveVariantUID == "0_dark_horizontal_optimized")
 if dark_variant then
     Tracker:AddMaps("maps/maps_dark.json")
 else
     Tracker:AddMaps("maps/maps.json")
 end
 
--- Locations
-ScriptHost:LoadScript("scripts/locations.lua")
-
 -- Layouts
 Tracker:AddLayouts("layouts/common.json")
 -- Every seed has Complete All Games and the 23 games, whatever Classic Kingdom Checks says.
 Tracker:AddLayouts("layouts/group_classic_kingdom.json")
-local horizontal_variant = (Tracker.ActiveVariantUID == "horizontal" or Tracker.ActiveVariantUID == "dark_horizontal"
-    or Tracker.ActiveVariantUID == "horizontal_compact" or Tracker.ActiveVariantUID == "dark_horizontal_compact")
-local compact_variant = (Tracker.ActiveVariantUID == "vertical_compact" or Tracker.ActiveVariantUID == "horizontal_compact"
-    or Tracker.ActiveVariantUID == "dark_vertical_compact" or Tracker.ActiveVariantUID == "dark_horizontal_compact")
-local optimized_variant = (Tracker.ActiveVariantUID == "1_horizontal_optimized" or Tracker.ActiveVariantUID == "0_dark_horizontal_optimized")
+local horizontal_variant = (Tracker.ActiveVariantUID == "horizontal"
+                         or Tracker.ActiveVariantUID == "dark_horizontal"
+                         or Tracker.ActiveVariantUID == "horizontal_compact"
+                         or Tracker.ActiveVariantUID == "dark_horizontal_compact")
+
+local compact_variant = (Tracker.ActiveVariantUID == "vertical_compact"
+                      or Tracker.ActiveVariantUID == "horizontal_compact"
+                      or Tracker.ActiveVariantUID == "dark_vertical_compact"
+                      or Tracker.ActiveVariantUID == "dark_horizontal_compact")
+
+local optimized_variant = (Tracker.ActiveVariantUID == "1_horizontal_optimized"
+                        or Tracker.ActiveVariantUID == "0_dark_horizontal_optimized")
+
 if optimized_variant then
     Tracker:AddLayouts("layouts/tracker_horizontal_optimized.json")
 elseif compact_variant then
@@ -52,7 +65,7 @@ else
 end
 Tracker:AddLayouts("layouts/broadcast.json")
 Tracker:AddLayouts("layouts/settings.json")
-
+--#endregion ORIGINAL
 -- Layout parts that follow the settings
 update_goal_layout()
 ScriptHost:AddWatchForCode("goal_layout_watch", "goal", update_goal_layout)
