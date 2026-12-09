@@ -6,9 +6,9 @@
 
 function update_goal_layout()
     local goal_obj = Tracker:FindObjectForCode("goal")
-    if goal_obj and goal_obj.CurrentStage == 1 then
-        Tracker:AddLayouts("layouts/goal_heart_pieces.json")
-    end
+    --if goal_obj and goal_obj.CurrentStage == 1 then
+    Tracker:AddLayouts("layouts/goal_heart_pieces.json")
+    --end
 end
 
 -- Stylesanity on: per-keyblade Style Change unlocks instead of the shared one.
