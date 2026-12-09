@@ -6,16 +6,10 @@
     "loop": true,
     "stages": [
       {
-        "img": "images/items/proof_of_fantasy.png",
-        "codes": "goal, goal_is_proofs",
-        "inherit_codes": false,
-        "name": "Goal - Collect 3 Proofs"
-      },
-      {
         "img": "images/items/heart_piece.png",
         "codes": "goal, goal_is_heart_pieces",
         "inherit_codes": false,
-        "name": "Goal - Collect 7 Heart Pieces"
+        "name": "Goal - Collect 1-30 Heart Pieces"
       }
     ]
   },
